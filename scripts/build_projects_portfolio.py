@@ -23,7 +23,7 @@ def bullet(t):story.append(Paragraph(t,styles['bullet'],bulletText='-'))
 def link(url,label):return '<link href="'+url+'" color="#21566B">'+label+'</link>'
 def head(sub):
  p('Gioia Zheng','title');p(sub,'subtitle')
- p('PROJECTS PORTFOLIO | Updated 19 November 2026','label')
+ p('PROJECTS PORTFOLIO | Updated 10 December 2026','label')
  p(link('https://gioiazheng.github.io','gioiazheng.github.io')+' | '+link('https://github.com/GioiaZheng','GitHub')+' | gioia.zheng@stud.tu-darmstadt.de','small')
 def boxes(items):
  cells=[P('<b>'+title+'</b><br/>'+text,'small') for title,text in items]
@@ -69,7 +69,7 @@ p('ACCEPTED TECHNICAL REPORT','label');p('Fixed Shrinkage for Predictive AI Eval
 p('<b>Gioia Zheng</b> | PAIEC at NeurIPS 2026 | Accepted and selected for poster presentation, November 2026')
 p('The submitted method predicts model correctness from few observed labels using fixed Beta(1,1) shrinkage, <b>(successes + 1) / (labels + 2)</b>, with random label acquisition.')
 boxes([('METHOD AND EVALUATION','Local experiments examine small-budget gains and low-success bias. Weaker shrinkage, transferred priors and lexical weighting did not meet the criteria for replacing the submitted method.'),('REPRODUCTION','Frozen report code revision, evaluation protocol, result summaries and synthetic-input checks that require no dataset, GPU or API.')])
-p(link('https://openreview.net/forum?id=unVHJGkE8n','Accepted report - OpenReview paper 29')+' | '+link('https://github.com/GioiaZheng/paiec-2026','Code and reproduction'))
+p(link('https://neurips.cc/virtual/2026/loc/sydney/183117','NeurIPS record')+' | '+link('https://openreview.net/forum?id=unVHJGkE8n','OpenReview report')+' | '+link('https://github.com/GioiaZheng/paiec-2026','Code and reproduction'))
 p('Poster selection does not imply an award, competition ranking, proceedings publication or completed presentation.','small')
 p('Merged open-source work','heading')
 boxes([('EVALUATION CORRECTNESS',link('https://github.com/vectara/open-rag-eval/pull/162','Open RAG Eval #162')+': preserved input order and added a regression test.<br/><br/>'+link('https://github.com/embeddings-benchmark/mteb/pull/4958','MTEB #4958')+': fixed duplicate counting for symmetric STS pairs.<br/><br/>'+link('https://github.com/embeddings-benchmark/mteb/pull/5323','MTEB #5323')+': updated GermanGovService retrieval to v2.'),('REPRODUCIBILITY AND DELIVERY',link('https://github.com/embeddings-benchmark/results/pull/676','MTEB Results #676')+': required run settings for new results.<br/><br/>'+link('https://github.com/embeddings-benchmark/leaderboard-frontend/pull/31','Leaderboard #31')+': added language-scope metadata and accessibility coverage.<br/><br/>'+link('https://github.com/castorini/pyserini/pull/2655','Pyserini #2655')+': fixed M-BEIR instruction lookup from cache-home paths.')])
