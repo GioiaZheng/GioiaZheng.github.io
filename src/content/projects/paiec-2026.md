@@ -5,7 +5,7 @@ order: 4
 featured: false
 academic: true
 status: maintained
-last_updated: "2026-11-19"
+last_updated: "2026-12-10"
 repo: https://github.com/GioiaZheng/paiec-2026
 tags: ["model-evaluation", "uncertainty", "reproducibility"]
 ---
@@ -21,6 +21,7 @@ The submitted method uses fixed Beta(1,1) shrinkage, `(successes + 1) / (labels 
 - [Source, accepted-report details and reproduction commands](https://github.com/GioiaZheng/paiec-2026)
 - [Results and limitations](https://github.com/GioiaZheng/paiec-2026/blob/main/RESULTS.md)
 - [Evaluation protocol](https://github.com/GioiaZheng/paiec-2026/blob/main/docs/evaluation_protocol.md)
+- [NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117)
 - [OpenReview report](https://openreview.net/forum?id=unVHJGkE8n)
 
 Report acceptance and poster selection are distinct from a competition award, ranking, proceedings publication, or completed presentation. No such additional claim is made here.
